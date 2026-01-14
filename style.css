@@ -1,0 +1,25 @@
+body{
+  background:#0f0f0f;
+  color:#fff;
+  font-family:Arial, sans-serif;
+  text-align:center;
+}
+.container{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  align-items:flex-start;
+}
+video{
+  width:360px;
+  border-radius:10px;
+  border:2px solid #444;
+  background:#000;
+}
+canvas{
+  border:2px solid #00ffaa;
+  background:#000;
+  border-radius:10px;
+}
+.label{ margin:6px 0; opacity:0.85; }
+#status{ margin-top:8px; font-size:14px; opacity:0.85; }
